@@ -6,6 +6,7 @@ export default function Navbar() {
             <Link to="/">Home</Link>
             <Link to="/todos">Tasks</Link>
             <Link to="/journals">Journal</Link>
+            <Link to="/meals">Meals</Link>
         </nav>
     );
 }
